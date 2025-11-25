@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GOV.UK Bank Holidays Explorer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>🔎 GOV.UK Bank Holidays Explorer</h1>
+      <p class="subtitle">Search and explore UK bank holidays via the GOV.UK public JSON API.</p>
+    </header>
+
+    <section class="controls">
+      <div class="control-row">
+        <label for="nation"><span>Nation</span></label>
+        <select id="nation">
+          <option value="england-and-wales">England and Wales</option>
+          <option value="scotland">Scotland</option>
+          <option value="northern-ireland">Northern Ireland</option>
+        </select>
+      </div>
+
+      <div class="control-row">
+        <label for="search"><span>Text search</span></label>
+        <input id="search" type="text" placeholder="e.g. Easter, Spring, Christmas..." />
+        <button id="fetchBtn" class="primary">Fetch holidays</button>
+      </div>
+    </section>
+
+    <section id="results" class="results">
+      <!-- Holiday list loads here -->
+    </section>
+
+    <section id="details" class="details">
+      <!-- Selected holiday details load here -->
+    </section>
+
+    <footer class="footer">
+      <p>Data source: GOV.UK Bank Holidays API • Public JSON</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
