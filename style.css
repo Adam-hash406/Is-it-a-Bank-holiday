@@ -1,0 +1,150 @@
+:root {
+  --bg: #0f1216;
+  --panel: #171b21;
+  --text: #e6ebf2;
+  --muted: #a4afbf;
+  --primary: #3b82f6;
+  --primary-700: #2563eb;
+  --accent: #22c55e;
+  --border: #253041;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.app {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+.header h1 {
+  margin: 0 0 8px 0;
+  font-weight: 700;
+}
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.controls {
+  display: grid;
+  gap: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.control-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+.control-row label span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+select, input[type="text"] {
+  background: #0c0f13;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+}
+select:focus, input[type="text"]:focus {
+  border-color: var(--primary);
+}
+
+.primary {
+  background: var(--primary);
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-left: 8px;
+}
+.primary:hover { background: var(--primary-700); }
+
+.results, .details {
+  margin-top: 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.results-list {
+  display: grid;
+  gap: 10px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+  background: #12161d;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+}
+.card h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.card .meta {
+  color: var(--muted);
+  font-size: 13px;
+}
+.card .view-btn {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.card .view-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.details h2 {
+  margin: 0 0 8px 0;
+}
+.details .row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.details .row .label {
+  color: var(--muted);
+}
+
+.footer {
+  margin-top: 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
